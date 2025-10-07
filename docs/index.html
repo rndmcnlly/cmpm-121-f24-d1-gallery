@@ -1,0 +1,2405 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Incremental Games Gallery</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+            background: #0f0f0f;
+            color: #fff;
+            padding: 2rem;
+        }
+        
+        h1 {
+            text-align: center;
+            margin-bottom: 3rem;
+            font-size: 2.5rem;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+        
+        .gallery {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(400px, 1fr));
+            gap: 2rem;
+            max-width: 1400px;
+            margin: 0 auto;
+        }
+        
+        .project-card {
+            background: #1a1a1a;
+            border-radius: 12px;
+            overflow: hidden;
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+            border: 1px solid #333;
+        }
+        
+        .project-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 40px rgba(102, 126, 234, 0.3);
+        }
+        
+        .screenshot-container {
+            position: relative;
+            width: 100%;
+            height: 300px;
+            overflow: hidden;
+            background: #000;
+        }
+        
+        .screenshot-container img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+        
+        .project-info {
+            padding: 1.5rem;
+        }
+        
+        .project-info h2 {
+            font-size: 1.5rem;
+            margin-bottom: 0.5rem;
+        }
+        
+        .project-info a {
+            color: #667eea;
+            text-decoration: none;
+            display: inline-block;
+            margin-top: 0.5rem;
+        }
+        
+        .project-info a:hover {
+            text-decoration: underline;
+        }
+        
+        .submitted-date {
+            color: #888;
+            font-size: 0.9rem;
+            margin-top: 0.5rem;
+        }
+        
+        .update-info {
+            text-align: center;
+            color: #666;
+            margin-top: 3rem;
+            font-size: 0.9rem;
+        }
+        
+
+    </style>
+</head>
+<body>
+    <h1>🎮 Incremental Games Gallery</h1>
+    
+    <div class="gallery">
+
+        <div class="project-card">
+            <div class="screenshot-container">
+                <img src="screenshots/game_84250_0.png" alt="Game Screenshot">
+            </div>
+            <div class="project-info">
+                <h2>kalimora</h2>
+                <a href="https://kalimora.github.io/cmpm-121-demo-1.git" target="_blank">Play Game →</a>
+                
+                <details style="margin-top: 0.5rem;">
+                    <summary style="cursor: pointer; color: #888; font-size: 0.8rem;">Console Messages (1)</summary>
+                    <pre style="background: #000; color: #0f0; padding: 0.5rem; font-size: 0.7rem; max-height: 200px; overflow-y: auto; white-space: pre-wrap;">[error] Failed to load resource: the server responded with a status of 404 ()</pre>
+                </details>
+            </div>
+        </div>
+
+        <div class="project-card">
+            <div class="screenshot-container">
+                <img src="screenshots/game_71924_0.png" alt="Game Screenshot">
+            </div>
+            <div class="project-info">
+                <h2>rndmcnlly</h2>
+                <a href="https://rndmcnlly.github.io/cmpm-121-demo-1.git" target="_blank">Play Game →</a>
+                
+                <details style="margin-top: 0.5rem;">
+                    <summary style="cursor: pointer; color: #888; font-size: 0.8rem;">Console Messages (1)</summary>
+                    <pre style="background: #000; color: #0f0; padding: 0.5rem; font-size: 0.7rem; max-height: 200px; overflow-y: auto; white-space: pre-wrap;">[error] Failed to load resource: the server responded with a status of 404 ()</pre>
+                </details>
+            </div>
+        </div>
+
+        <div class="project-card">
+            <div class="screenshot-container">
+                <img src="screenshots/game_100500_0.png" alt="Game Screenshot">
+            </div>
+            <div class="project-info">
+                <h2>cornerloan</h2>
+                <a href="https://cornerloan.github.io/cmpm-121-demo-1" target="_blank">Play Game →</a>
+                
+            </div>
+        </div>
+
+        <div class="project-card">
+            <div class="screenshot-container">
+                <img src="screenshots/game_58128_0.png" alt="Game Screenshot">
+            </div>
+            <div class="project-info">
+                <h2>MylesAndersson140</h2>
+                <a href="https://MylesAndersson140.github.io/cmpm-121-demo-1" target="_blank">Play Game →</a>
+                
+            </div>
+        </div>
+
+        <div class="project-card">
+            <div class="screenshot-container">
+                <img src="screenshots/game_69099_0.png" alt="Game Screenshot">
+            </div>
+            <div class="project-info">
+                <h2>Klundyy</h2>
+                <a href="https://Klundyy.github.io/cmpm-121-demo-1" target="_blank">Play Game →</a>
+                
+            </div>
+        </div>
+
+        <div class="project-card">
+            <div class="screenshot-container">
+                <img src="screenshots/game_72834_0.png" alt="Game Screenshot">
+            </div>
+            <div class="project-info">
+                <h2>dexhoang</h2>
+                <a href="https://dexhoang.github.io/cmpm-121-demo-1" target="_blank">Play Game →</a>
+                
+            </div>
+        </div>
+
+        <div class="project-card">
+            <div class="screenshot-container">
+                <img src="screenshots/game_102827_0.png" alt="Game Screenshot">
+            </div>
+            <div class="project-info">
+                <h2>ryosafadi</h2>
+                <a href="https://ryosafadi.github.io/cmpm-121-demo-1" target="_blank">Play Game →</a>
+                
+            </div>
+        </div>
+
+        <div class="project-card">
+            <div class="screenshot-container">
+                <img src="screenshots/game_75738_0.png" alt="Game Screenshot">
+            </div>
+            <div class="project-info">
+                <h2>cohamil</h2>
+                <a href="https://cohamil.github.io/cmpm-121-demo-1" target="_blank">Play Game →</a>
+                
+            </div>
+        </div>
+
+        <div class="project-card">
+            <div class="screenshot-container">
+                <img src="screenshots/game_71658_0.png" alt="Game Screenshot">
+            </div>
+            <div class="project-info">
+                <h2>nityamthakur</h2>
+                <a href="https://nityamthakur.github.io/cmpm-121-demo-1" target="_blank">Play Game →</a>
+                
+                <details style="margin-top: 0.5rem;">
+                    <summary style="cursor: pointer; color: #888; font-size: 0.8rem;">Console Messages (1)</summary>
+                    <pre style="background: #000; color: #0f0; padding: 0.5rem; font-size: 0.7rem; max-height: 200px; overflow-y: auto; white-space: pre-wrap;">[log] Casino Clicker fully expanded with additional games and descriptions!</pre>
+                </details>
+            </div>
+        </div>
+
+        <div class="project-card">
+            <div class="screenshot-container">
+                <img src="screenshots/game_75478_0.png" alt="Game Screenshot">
+            </div>
+            <div class="project-info">
+                <h2>Ghaiby</h2>
+                <a href="https://Ghaiby.github.io/cmpm-121-demo-1" target="_blank">Play Game →</a>
+                
+            </div>
+        </div>
+
+        <div class="project-card">
+            <div class="screenshot-container">
+                <img src="screenshots/game_98389_0.png" alt="Game Screenshot">
+            </div>
+            <div class="project-info">
+                <h2>Spero86</h2>
+                <a href="https://Spero86.github.io/cmpm-121-demo-1" target="_blank">Play Game →</a>
+                
+            </div>
+        </div>
+
+        <div class="project-card">
+            <div class="screenshot-container">
+                <img src="screenshots/game_87105_0.png" alt="Game Screenshot">
+            </div>
+            <div class="project-info">
+                <h2>Mont464</h2>
+                <a href="https://Mont464.github.io/cmpm-121-demo-1" target="_blank">Play Game →</a>
+                
+            </div>
+        </div>
+
+        <div class="project-card">
+            <div class="screenshot-container">
+                <img src="screenshots/game_83665_0.png" alt="Game Screenshot">
+            </div>
+            <div class="project-info">
+                <h2>lharnist22</h2>
+                <a href="https://lharnist22.github.io/cmpm-121-demo-1" target="_blank">Play Game →</a>
+                
+            </div>
+        </div>
+
+        <div class="project-card">
+            <div class="screenshot-container">
+                <img src="screenshots/game_68488_0.png" alt="Game Screenshot">
+            </div>
+            <div class="project-info">
+                <h2>proudnhello</h2>
+                <a href="https://proudnhello.github.io/cmpm-121-demo-1" target="_blank">Play Game →</a>
+                
+            </div>
+        </div>
+
+        <div class="project-card">
+            <div class="screenshot-container">
+                <img src="screenshots/game_71120_0.png" alt="Game Screenshot">
+            </div>
+            <div class="project-info">
+                <h2>edmfong</h2>
+                <a href="https://edmfong.github.io/cmpm-121-demo-1" target="_blank">Play Game →</a>
+                
+            </div>
+        </div>
+
+        <div class="project-card">
+            <div class="screenshot-container">
+                <img src="screenshots/game_69262_0.png" alt="Game Screenshot">
+            </div>
+            <div class="project-info">
+                <h2>jadyobri</h2>
+                <a href="https://jadyobri.github.io/cmpm-121-demo-1" target="_blank">Play Game →</a>
+                
+            </div>
+        </div>
+
+        <div class="project-card">
+            <div class="screenshot-container">
+                <img src="screenshots/game_97823_0.png" alt="Game Screenshot">
+            </div>
+            <div class="project-info">
+                <h2>BuzyBeeC</h2>
+                <a href="https://BuzyBeeC.github.io/cmpm-121-demo-1" target="_blank">Play Game →</a>
+                
+                <details style="margin-top: 0.5rem;">
+                    <summary style="cursor: pointer; color: #888; font-size: 0.8rem;">Console Messages (1)</summary>
+                    <pre style="background: #000; color: #0f0; padding: 0.5rem; font-size: 0.7rem; max-height: 200px; overflow-y: auto; white-space: pre-wrap;">[error] Failed to load resource: the server responded with a status of 404 ()</pre>
+                </details>
+            </div>
+        </div>
+
+        <div class="project-card">
+            <div class="screenshot-container">
+                <img src="screenshots/game_74467_0.png" alt="Game Screenshot">
+            </div>
+            <div class="project-info">
+                <h2>mikiz1738</h2>
+                <a href="https://mikiz1738.github.io/cmpm-121-demo-1" target="_blank">Play Game →</a>
+                
+            </div>
+        </div>
+
+        <div class="project-card">
+            <div class="screenshot-container">
+                <img src="screenshots/game_72490_0.png" alt="Game Screenshot">
+            </div>
+            <div class="project-info">
+                <h2>lorclau</h2>
+                <a href="https://lorclau.github.io/cmpm-121-demo-1" target="_blank">Play Game →</a>
+                
+            </div>
+        </div>
+
+        <div class="project-card">
+            <div class="screenshot-container">
+                <img src="screenshots/game_83805_0.png" alt="Game Screenshot">
+            </div>
+            <div class="project-info">
+                <h2>KrithikDhandapani</h2>
+                <a href="https://KrithikDhandapani.github.io/cmpm-121-demo-1.git" target="_blank">Play Game →</a>
+                
+                <details style="margin-top: 0.5rem;">
+                    <summary style="cursor: pointer; color: #888; font-size: 0.8rem;">Console Messages (1)</summary>
+                    <pre style="background: #000; color: #0f0; padding: 0.5rem; font-size: 0.7rem; max-height: 200px; overflow-y: auto; white-space: pre-wrap;">[error] Failed to load resource: the server responded with a status of 404 ()</pre>
+                </details>
+            </div>
+        </div>
+
+        <div class="project-card">
+            <div class="screenshot-container">
+                <img src="screenshots/game_69286_0.png" alt="Game Screenshot">
+            </div>
+            <div class="project-info">
+                <h2>jchen577</h2>
+                <a href="https://jchen577.github.io/cmpm-121-demo-1" target="_blank">Play Game →</a>
+                
+            </div>
+        </div>
+
+        <div class="project-card">
+            <div class="screenshot-container">
+                <img src="screenshots/game_75751_0.png" alt="Game Screenshot">
+            </div>
+            <div class="project-info">
+                <h2>alhinator</h2>
+                <a href="https://alhinator.github.io/cmpm-121-demo-1" target="_blank">Play Game →</a>
+                
+            </div>
+        </div>
+
+        <div class="project-card">
+            <div class="screenshot-container">
+                <img src="screenshots/game_73830_0.png" alt="Game Screenshot">
+            </div>
+            <div class="project-info">
+                <h2>ykijel</h2>
+                <a href="https://ykijel.github.io/cmpm-121-demo-1" target="_blank">Play Game →</a>
+                
+                <details style="margin-top: 0.5rem;">
+                    <summary style="cursor: pointer; color: #888; font-size: 0.8rem;">Console Messages (1)</summary>
+                    <pre style="background: #000; color: #0f0; padding: 0.5rem; font-size: 0.7rem; max-height: 200px; overflow-y: auto; white-space: pre-wrap;">[error] Failed to load resource: the server responded with a status of 404 ()</pre>
+                </details>
+            </div>
+        </div>
+
+        <div class="project-card">
+            <div class="screenshot-container">
+                <img src="screenshots/game_100691_0.png" alt="Game Screenshot">
+            </div>
+            <div class="project-info">
+                <h2>amphy0</h2>
+                <a href="https://amphy0.github.io/cmpm-121-demo-1" target="_blank">Play Game →</a>
+                
+            </div>
+        </div>
+
+        <div class="project-card">
+            <div class="screenshot-container">
+                <img src="screenshots/game_70667_0.png" alt="Game Screenshot">
+            </div>
+            <div class="project-info">
+                <h2>JackyPHO</h2>
+                <a href="https://JackyPHO.github.io/cmpm-121-demo-1" target="_blank">Play Game →</a>
+                
+            </div>
+        </div>
+
+        <div class="project-card">
+            <div class="screenshot-container">
+                <img src="screenshots/game_75645_0.png" alt="Game Screenshot">
+            </div>
+            <div class="project-info">
+                <h2>RahaZaman</h2>
+                <a href="https://RahaZaman.github.io/cmpm-121-demo-1" target="_blank">Play Game →</a>
+                
+                <details style="margin-top: 0.5rem;">
+                    <summary style="cursor: pointer; color: #888; font-size: 0.8rem;">Console Messages (1)</summary>
+                    <pre style="background: #000; color: #0f0; padding: 0.5rem; font-size: 0.7rem; max-height: 200px; overflow-y: auto; white-space: pre-wrap;">[error] Failed to load resource: the server responded with a status of 404 ()</pre>
+                </details>
+            </div>
+        </div>
+
+        <div class="project-card">
+            <div class="screenshot-container">
+                <img src="screenshots/game_69125_0.png" alt="Game Screenshot">
+            </div>
+            <div class="project-info">
+                <h2>ZaneShan</h2>
+                <a href="https://ZaneShan.github.io/cmpm-121-demo-1" target="_blank">Play Game →</a>
+                
+            </div>
+        </div>
+
+        <div class="project-card">
+            <div class="screenshot-container">
+                <img src="screenshots/game_70486_0.png" alt="Game Screenshot">
+            </div>
+            <div class="project-info">
+                <h2>ishachury20</h2>
+                <a href="https://ishachury20.github.io/cmpm-121-demo-1" target="_blank">Play Game →</a>
+                
+            </div>
+        </div>
+
+        <div class="project-card">
+            <div class="screenshot-container">
+                <img src="screenshots/game_71157_0.png" alt="Game Screenshot">
+            </div>
+            <div class="project-info">
+                <h2>firekicks</h2>
+                <a href="https://firekicks.github.io/cmpm-121-demo-1" target="_blank">Play Game →</a>
+                
+                <details style="margin-top: 0.5rem;">
+                    <summary style="cursor: pointer; color: #888; font-size: 0.8rem;">Console Messages (1)</summary>
+                    <pre style="background: #000; color: #0f0; padding: 0.5rem; font-size: 0.7rem; max-height: 200px; overflow-y: auto; white-space: pre-wrap;">[error] Failed to load resource: the server responded with a status of 404 ()</pre>
+                </details>
+            </div>
+        </div>
+
+        <div class="project-card">
+            <div class="screenshot-container">
+                <img src="screenshots/game_84748_0.png" alt="Game Screenshot">
+            </div>
+            <div class="project-info">
+                <h2>Articunolies</h2>
+                <a href="https://Articunolies.github.io/cmpm-121-demo-1" target="_blank">Play Game →</a>
+                
+            </div>
+        </div>
+
+        <div class="project-card">
+            <div class="screenshot-container">
+                <img src="screenshots/game_69279_0.png" alt="Game Screenshot">
+            </div>
+            <div class="project-info">
+                <h2>yingting1018</h2>
+                <a href="https://yingting1018.github.io/cmpm-121-demo-1" target="_blank">Play Game →</a>
+                
+                <details style="margin-top: 0.5rem;">
+                    <summary style="cursor: pointer; color: #888; font-size: 0.8rem;">Console Messages (1)</summary>
+                    <pre style="background: #000; color: #0f0; padding: 0.5rem; font-size: 0.7rem; max-height: 200px; overflow-y: auto; white-space: pre-wrap;">[error] Failed to load resource: the server responded with a status of 404 ()</pre>
+                </details>
+            </div>
+        </div>
+
+        <div class="project-card">
+            <div class="screenshot-container">
+                <img src="screenshots/game_67767_0.png" alt="Game Screenshot">
+            </div>
+            <div class="project-info">
+                <h2>dathphan</h2>
+                <a href="https://dathphan.github.io/cmpm-121-demo-1" target="_blank">Play Game →</a>
+                
+            </div>
+        </div>
+
+        <div class="project-card">
+            <div class="screenshot-container">
+                <img src="screenshots/game_82735_0.png" alt="Game Screenshot">
+            </div>
+            <div class="project-info">
+                <h2>as0mdude</h2>
+                <a href="https://as0mdude.github.io/cmpm-121-demo-1" target="_blank">Play Game →</a>
+                
+                <details style="margin-top: 0.5rem;">
+                    <summary style="cursor: pointer; color: #888; font-size: 0.8rem;">Console Messages (1)</summary>
+                    <pre style="background: #000; color: #0f0; padding: 0.5rem; font-size: 0.7rem; max-height: 200px; overflow-y: auto; white-space: pre-wrap;">[error] Failed to load resource: the server responded with a status of 404 ()</pre>
+                </details>
+            </div>
+        </div>
+
+        <div class="project-card">
+            <div class="screenshot-container">
+                <img src="screenshots/game_102964_0.png" alt="Game Screenshot">
+            </div>
+            <div class="project-info">
+                <h2>hasinae</h2>
+                <a href="https://hasinae.github.io/cmpm-121-demo-1" target="_blank">Play Game →</a>
+                
+            </div>
+        </div>
+
+        <div class="project-card">
+            <div class="screenshot-container">
+                <img src="screenshots/game_75524_0.png" alt="Game Screenshot">
+            </div>
+            <div class="project-info">
+                <h2>SheaLine</h2>
+                <a href="https://SheaLine.github.io/cmpm-121-demo-1.git" target="_blank">Play Game →</a>
+                
+                <details style="margin-top: 0.5rem;">
+                    <summary style="cursor: pointer; color: #888; font-size: 0.8rem;">Console Messages (1)</summary>
+                    <pre style="background: #000; color: #0f0; padding: 0.5rem; font-size: 0.7rem; max-height: 200px; overflow-y: auto; white-space: pre-wrap;">[error] Failed to load resource: the server responded with a status of 404 ()</pre>
+                </details>
+            </div>
+        </div>
+
+        <div class="project-card">
+            <div class="screenshot-container">
+                <img src="screenshots/game_96964_0.png" alt="Game Screenshot">
+            </div>
+            <div class="project-info">
+                <h2>graceHerman</h2>
+                <a href="https://graceHerman.github.io/cmpm-121-demo-1" target="_blank">Play Game →</a>
+                
+            </div>
+        </div>
+
+        <div class="project-card">
+            <div class="screenshot-container">
+                <img src="screenshots/game_88702_0.png" alt="Game Screenshot">
+            </div>
+            <div class="project-info">
+                <h2>QiheWangqwang122</h2>
+                <a href="https://QiheWangqwang122.github.io/document1" target="_blank">Play Game →</a>
+                
+            </div>
+        </div>
+
+        <div class="project-card">
+            <div class="screenshot-container">
+                <img src="screenshots/game_71226_0.png" alt="Game Screenshot">
+            </div>
+            <div class="project-info">
+                <h2>chargeling</h2>
+                <a href="https://chargeling.github.io/cmpm-121-demo-1" target="_blank">Play Game →</a>
+                
+                <details style="margin-top: 0.5rem;">
+                    <summary style="cursor: pointer; color: #888; font-size: 0.8rem;">Console Messages (1)</summary>
+                    <pre style="background: #000; color: #0f0; padding: 0.5rem; font-size: 0.7rem; max-height: 200px; overflow-y: auto; white-space: pre-wrap;">[error] Failed to load resource: the server responded with a status of 404 ()</pre>
+                </details>
+            </div>
+        </div>
+
+        <div class="project-card">
+            <div class="screenshot-container">
+                <img src="screenshots/game_67845_0.png" alt="Game Screenshot">
+            </div>
+            <div class="project-info">
+                <h2>jible</h2>
+                <a href="https://jible.github.io/cmpm-121-demo-1.git" target="_blank">Play Game →</a>
+                
+                <details style="margin-top: 0.5rem;">
+                    <summary style="cursor: pointer; color: #888; font-size: 0.8rem;">Console Messages (1)</summary>
+                    <pre style="background: #000; color: #0f0; padding: 0.5rem; font-size: 0.7rem; max-height: 200px; overflow-y: auto; white-space: pre-wrap;">[error] Failed to load resource: the server responded with a status of 404 ()</pre>
+                </details>
+            </div>
+        </div>
+
+        <div class="project-card">
+            <div class="screenshot-container">
+                <img src="screenshots/game_68819_0.png" alt="Game Screenshot">
+            </div>
+            <div class="project-info">
+                <h2>jhuan280</h2>
+                <a href="https://jhuan280.github.io/cmpm-121-demo-1" target="_blank">Play Game →</a>
+                
+            </div>
+        </div>
+
+        <div class="project-card">
+            <div class="screenshot-container">
+                <img src="screenshots/game_92066_0.png" alt="Game Screenshot">
+            </div>
+            <div class="project-info">
+                <h2>vinhta1</h2>
+                <a href="https://vinhta1.github.io/cmpm-121-demo-1" target="_blank">Play Game →</a>
+                
+            </div>
+        </div>
+
+        <div class="project-card">
+            <div class="screenshot-container">
+                <img src="screenshots/game_100597_0.png" alt="Game Screenshot">
+            </div>
+            <div class="project-info">
+                <h2>jjoshall</h2>
+                <a href="https://jjoshall.github.io/cmpm-121-demo-1" target="_blank">Play Game →</a>
+                
+            </div>
+        </div>
+
+        <div class="project-card">
+            <div class="screenshot-container">
+                <img src="screenshots/game_73317_0.png" alt="Game Screenshot">
+            </div>
+            <div class="project-info">
+                <h2>ljcui1</h2>
+                <a href="https://ljcui1.github.io/cmpm-121-demo-1" target="_blank">Play Game →</a>
+                
+            </div>
+        </div>
+
+        <div class="project-card">
+            <div class="screenshot-container">
+                <img src="screenshots/game_106728_0.png" alt="Game Screenshot">
+            </div>
+            <div class="project-info">
+                <h2>vxtmp</h2>
+                <a href="https://vxtmp.github.io/cmpm-121-demo-1" target="_blank">Play Game →</a>
+                
+            </div>
+        </div>
+
+        <div class="project-card">
+            <div class="screenshot-container">
+                <img src="screenshots/game_7802_0.png" alt="Game Screenshot">
+            </div>
+            <div class="project-info">
+                <h2>blujai831</h2>
+                <a href="https://blujai831.github.io/cmpm-121-demo-1" target="_blank">Play Game →</a>
+                
+                <details style="margin-top: 0.5rem;">
+                    <summary style="cursor: pointer; color: #888; font-size: 0.8rem;">Console Messages (1)</summary>
+                    <pre style="background: #000; color: #0f0; padding: 0.5rem; font-size: 0.7rem; max-height: 200px; overflow-y: auto; white-space: pre-wrap;">[error] Failed to load resource: the server responded with a status of 404 ()</pre>
+                </details>
+            </div>
+        </div>
+
+        <div class="project-card">
+            <div class="screenshot-container">
+                <img src="screenshots/game_101867_0.png" alt="Game Screenshot">
+            </div>
+            <div class="project-info">
+                <h2>EPaz0</h2>
+                <a href="https://EPaz0.github.io/cmpm-121-demo-1" target="_blank">Play Game →</a>
+                
+            </div>
+        </div>
+
+        <div class="project-card">
+            <div class="screenshot-container">
+                <img src="screenshots/game_70990_0.png" alt="Game Screenshot">
+            </div>
+            <div class="project-info">
+                <h2>Beepered</h2>
+                <a href="https://Beepered.github.io/cmpm-121-demo-1" target="_blank">Play Game →</a>
+                
+            </div>
+        </div>
+
+        <div class="project-card">
+            <div class="screenshot-container">
+                <img src="screenshots/game_83031_0.png" alt="Game Screenshot">
+            </div>
+            <div class="project-info">
+                <h2>jjanzen93</h2>
+                <a href="https://jjanzen93.github.io/cmpm-121-demo-1" target="_blank">Play Game →</a>
+                
+            </div>
+        </div>
+
+        <div class="project-card">
+            <div class="screenshot-container">
+                <img src="screenshots/game_71775_0.png" alt="Game Screenshot">
+            </div>
+            <div class="project-info">
+                <h2>CCroyPerrett</h2>
+                <a href="https://CCroyPerrett.github.io/cmpm-121-demo-1" target="_blank">Play Game →</a>
+                
+                <details style="margin-top: 0.5rem;">
+                    <summary style="cursor: pointer; color: #888; font-size: 0.8rem;">Console Messages (1)</summary>
+                    <pre style="background: #000; color: #0f0; padding: 0.5rem; font-size: 0.7rem; max-height: 200px; overflow-y: auto; white-space: pre-wrap;">[error] Failed to load resource: the server responded with a status of 404 ()</pre>
+                </details>
+            </div>
+        </div>
+
+        <div class="project-card">
+            <div class="screenshot-container">
+                <img src="screenshots/game_85919_0.png" alt="Game Screenshot">
+            </div>
+            <div class="project-info">
+                <h2>aydenl3</h2>
+                <a href="https://aydenl3.github.io/cmpm-121-demo-1.git" target="_blank">Play Game →</a>
+                
+                <details style="margin-top: 0.5rem;">
+                    <summary style="cursor: pointer; color: #888; font-size: 0.8rem;">Console Messages (1)</summary>
+                    <pre style="background: #000; color: #0f0; padding: 0.5rem; font-size: 0.7rem; max-height: 200px; overflow-y: auto; white-space: pre-wrap;">[error] Failed to load resource: the server responded with a status of 404 ()</pre>
+                </details>
+            </div>
+        </div>
+
+        <div class="project-card">
+            <div class="screenshot-container">
+                <img src="screenshots/game_100648_0.png" alt="Game Screenshot">
+            </div>
+            <div class="project-info">
+                <h2>WontonsofDMG</h2>
+                <a href="https://WontonsofDMG.github.io/cmpm-121-demo-1" target="_blank">Play Game →</a>
+                
+            </div>
+        </div>
+
+        <div class="project-card">
+            <div class="screenshot-container">
+                <img src="screenshots/game_94932_0.png" alt="Game Screenshot">
+            </div>
+            <div class="project-info">
+                <h2>EmilSabev03</h2>
+                <a href="https://EmilSabev03.github.io/cmpm-121-demo-1" target="_blank">Play Game →</a>
+                
+            </div>
+        </div>
+
+        <div class="project-card">
+            <div class="screenshot-container">
+                <img src="screenshots/game_69359_0.png" alt="Game Screenshot">
+            </div>
+            <div class="project-info">
+                <h2>zokamou</h2>
+                <a href="https://zokamou.github.io/cmpm-121-demo-1" target="_blank">Play Game →</a>
+                
+            </div>
+        </div>
+
+        <div class="project-card">
+            <div class="screenshot-container">
+                <img src="screenshots/game_85439_0.png" alt="Game Screenshot">
+            </div>
+            <div class="project-info">
+                <h2>brian-feng</h2>
+                <a href="https://brian-feng.github.io/cmpm-121-demo-1" target="_blank">Play Game →</a>
+                
+            </div>
+        </div>
+
+        <div class="project-card">
+            <div class="screenshot-container">
+                <img src="screenshots/game_75236_0.png" alt="Game Screenshot">
+            </div>
+            <div class="project-info">
+                <h2>tblagarrett</h2>
+                <a href="https://tblagarrett.github.io/cmpm-121-demo-1/" target="_blank">Play Game →</a>
+                
+            </div>
+        </div>
+
+        <div class="project-card">
+            <div class="screenshot-container">
+                <img src="screenshots/game_70496_0.png" alt="Game Screenshot">
+            </div>
+            <div class="project-info">
+                <h2>eeg0re</h2>
+                <a href="https://eeg0re.github.io/cmpm-121-demo-1" target="_blank">Play Game →</a>
+                
+            </div>
+        </div>
+
+        <div class="project-card">
+            <div class="screenshot-container">
+                <img src="screenshots/game_71225_0.png" alt="Game Screenshot">
+            </div>
+            <div class="project-info">
+                <h2>6YuQing6</h2>
+                <a href="https://6YuQing6.github.io/cat-fishing-cmpm121-demo1" target="_blank">Play Game →</a>
+                
+            </div>
+        </div>
+
+        <div class="project-card">
+            <div class="screenshot-container">
+                <img src="screenshots/game_102889_0.png" alt="Game Screenshot">
+            </div>
+            <div class="project-info">
+                <h2>collectioncard</h2>
+                <a href="https://collectioncard.github.io/Turtle-Tapper" target="_blank">Play Game →</a>
+                
+            </div>
+        </div>
+
+        <div class="project-card">
+            <div class="screenshot-container">
+                <img src="screenshots/game_97665_0.png" alt="Game Screenshot">
+            </div>
+            <div class="project-info">
+                <h2>LifeHckr</h2>
+                <a href="https://LifeHckr.github.io/cmpm-121-d1-incremental" target="_blank">Play Game →</a>
+                
+            </div>
+        </div>
+
+        <div class="project-card">
+            <div class="screenshot-container">
+                <img src="screenshots/game_73526_0.png" alt="Game Screenshot">
+            </div>
+            <div class="project-info">
+                <h2>g4mer9</h2>
+                <a href="https://g4mer9.github.io/cmpm-121-demo-1" target="_blank">Play Game →</a>
+                
+            </div>
+        </div>
+
+        <div class="project-card">
+            <div class="screenshot-container">
+                <img src="screenshots/game_72661_0.png" alt="Game Screenshot">
+            </div>
+            <div class="project-info">
+                <h2>JackWilhelm</h2>
+                <a href="https://JackWilhelm.github.io/cmpm-121-demo-1" target="_blank">Play Game →</a>
+                
+            </div>
+        </div>
+
+        <div class="project-card">
+            <div class="screenshot-container">
+                <img src="screenshots/game_45348_0.png" alt="Game Screenshot">
+            </div>
+            <div class="project-info">
+                <h2>kami-lel</h2>
+                <a href="https://kami-lel.github.io/ucsc-cmpm121-demo1" target="_blank">Play Game →</a>
+                
+                <details style="margin-top: 0.5rem;">
+                    <summary style="cursor: pointer; color: #888; font-size: 0.8rem;">Console Messages (5)</summary>
+                    <pre style="background: #000; color: #0f0; padding: 0.5rem; font-size: 0.7rem; max-height: 200px; overflow-y: auto; white-space: pre-wrap;">[error] Failed to load resource: the server responded with a status of 404 ()
+[error] Failed to load resource: the server responded with a status of 404 ()
+[error] Failed to load resource: the server responded with a status of 404 ()
+[error] Failed to load resource: the server responded with a status of 404 ()
+[error] Failed to load resource: the server responded with a status of 404 ()</pre>
+                </details>
+            </div>
+        </div>
+
+        <div class="project-card">
+            <div class="screenshot-container">
+                <img src="screenshots/game_61202_0.png" alt="Game Screenshot">
+            </div>
+            <div class="project-info">
+                <h2>BigWiinner</h2>
+                <a href="https://BigWiinner.github.io/cmpm-121-demo-1" target="_blank">Play Game →</a>
+                
+                <details style="margin-top: 0.5rem;">
+                    <summary style="cursor: pointer; color: #888; font-size: 0.8rem;">Console Messages (5)</summary>
+                    <pre style="background: #000; color: #0f0; padding: 0.5rem; font-size: 0.7rem; max-height: 200px; overflow-y: auto; white-space: pre-wrap;">[log] {name: Hire recruiters, cost: 10, rate: 0.1, description: Recruiters call every household, raking in 1 draft every 10 seconds}
+[log] {name: Make pro-rat propaganda, cost: 100, rate: 2, description: More rats make for fewer problems! 2 drafts per second}
+[log] {name: Make rat recruitment commercials, cost: 1000, rate: 50, description: Every rat will prosper when you sign up today! 50 drafts per second}
+[log] {name: Make a pro-rat news network, cost: 10000, rate: 2000, description: Today's topic: how humans are destroying the world…s are the ones to save it. 2000 drafts per second}
+[log] {name: Become the rat president, cost: 1000000, rate: 40000, description: Why is there no term limit? 40,000 rats per second}</pre>
+                </details>
+            </div>
+        </div>
+
+        <div class="project-card">
+            <div class="screenshot-container">
+                <img src="screenshots/game_84374_0.png" alt="Game Screenshot">
+            </div>
+            <div class="project-info">
+                <h2>maozblan</h2>
+                <a href="https://maozblan.github.io/cmpm-121-demo-1" target="_blank">Play Game →</a>
+                
+                <details style="margin-top: 0.5rem;">
+                    <summary style="cursor: pointer; color: #888; font-size: 0.8rem;">Console Messages (1)</summary>
+                    <pre style="background: #000; color: #0f0; padding: 0.5rem; font-size: 0.7rem; max-height: 200px; overflow-y: auto; white-space: pre-wrap;">[log] no one wants coffee</pre>
+                </details>
+            </div>
+        </div>
+
+        <div class="project-card">
+            <div class="screenshot-container">
+                <img src="screenshots/game_59053_0.png" alt="Game Screenshot">
+            </div>
+            <div class="project-info">
+                <h2>JcGracey1</h2>
+                <a href="https://JcGracey1.github.io/cmpm-121-demo-1" target="_blank">Play Game →</a>
+                
+            </div>
+        </div>
+
+        <div class="project-card">
+            <div class="screenshot-container">
+                <img src="screenshots/game_60224_0.png" alt="Game Screenshot">
+            </div>
+            <div class="project-info">
+                <h2>tranhunter84</h2>
+                <a href="https://tranhunter84.github.io/cmpm-121-demo-1" target="_blank">Play Game →</a>
+                
+                <details style="margin-top: 0.5rem;">
+                    <summary style="cursor: pointer; color: #888; font-size: 0.8rem;">Console Messages (1)</summary>
+                    <pre style="background: #000; color: #0f0; padding: 0.5rem; font-size: 0.7rem; max-height: 200px; overflow-y: auto; white-space: pre-wrap;">[error] Failed to load resource: the server responded with a status of 404 ()</pre>
+                </details>
+            </div>
+        </div>
+
+        <div class="project-card">
+            <div class="screenshot-container">
+                <img src="screenshots/game_64870_0.png" alt="Game Screenshot">
+            </div>
+            <div class="project-info">
+                <h2>shawn-sw</h2>
+                <a href="https://shawn-sw.github.io/cmpm-121-demo-1" target="_blank">Play Game →</a>
+                
+            </div>
+        </div>
+
+        <div class="project-card">
+            <div class="screenshot-container">
+                <img src="screenshots/game_70755_0.png" alt="Game Screenshot">
+            </div>
+            <div class="project-info">
+                <h2>hrong1</h2>
+                <a href="https://hrong1.github.io/cmpm-121-demo-1" target="_blank">Play Game →</a>
+                
+            </div>
+        </div>
+
+        <div class="project-card">
+            <div class="screenshot-container">
+                <img src="screenshots/game_94957_0.png" alt="Game Screenshot">
+            </div>
+            <div class="project-info">
+                <h2>sym-z</h2>
+                <a href="https://sym-z.github.io/cmpm-121-demo-1" target="_blank">Play Game →</a>
+                
+            </div>
+        </div>
+
+        <div class="project-card">
+            <div class="screenshot-container">
+                <img src="screenshots/game_82731_0.png" alt="Game Screenshot">
+            </div>
+            <div class="project-info">
+                <h2>egitelma</h2>
+                <a href="https://egitelma.github.io/cmpm-121-demo-1" target="_blank">Play Game →</a>
+                
+            </div>
+        </div>
+
+        <div class="project-card">
+            <div class="screenshot-container">
+                <img src="screenshots/game_70217_0.png" alt="Game Screenshot">
+            </div>
+            <div class="project-info">
+                <h2>KennyLi6</h2>
+                <a href="https://KennyLi6.github.io/cmpm-121-demo-1" target="_blank">Play Game →</a>
+                
+            </div>
+        </div>
+
+        <div class="project-card">
+            <div class="screenshot-container">
+                <img src="screenshots/game_71291_0.png" alt="Game Screenshot">
+            </div>
+            <div class="project-info">
+                <h2>ryviance</h2>
+                <a href="https://ryviance.github.io/cmpm-121-demo-1" target="_blank">Play Game →</a>
+                
+                <details style="margin-top: 0.5rem;">
+                    <summary style="cursor: pointer; color: #888; font-size: 0.8rem;">Console Messages (1)</summary>
+                    <pre style="background: #000; color: #0f0; padding: 0.5rem; font-size: 0.7rem; max-height: 200px; overflow-y: auto; white-space: pre-wrap;">[error] Failed to load resource: the server responded with a status of 404 ()</pre>
+                </details>
+            </div>
+        </div>
+
+        <div class="project-card">
+            <div class="screenshot-container">
+                <img src="screenshots/game_88976_0.png" alt="Game Screenshot">
+            </div>
+            <div class="project-info">
+                <h2>CJMoshy</h2>
+                <a href="https://CJMoshy.github.io/cmpm-121-demo-1" target="_blank">Play Game →</a>
+                
+            </div>
+        </div>
+
+        <div class="project-card">
+            <div class="screenshot-container">
+                <img src="screenshots/game_100818_0.png" alt="Game Screenshot">
+            </div>
+            <div class="project-info">
+                <h2>HengyangYe</h2>
+                <a href="https://HengyangYe.github.io/cmpm-121-demo-1" target="_blank">Play Game →</a>
+                
+            </div>
+        </div>
+
+        <div class="project-card">
+            <div class="screenshot-container">
+                <img src="screenshots/game_75719_0.png" alt="Game Screenshot">
+            </div>
+            <div class="project-info">
+                <h2>saimamukadam</h2>
+                <a href="https://saimamukadam.github.io/cmpm-121-demo-1" target="_blank">Play Game →</a>
+                
+            </div>
+        </div>
+
+        <div class="project-card">
+            <div class="screenshot-container">
+                <img src="screenshots/game_68583_0.png" alt="Game Screenshot">
+            </div>
+            <div class="project-info">
+                <h2>frshi19</h2>
+                <a href="https://frshi19.github.io/cmpm-121-demo-1" target="_blank">Play Game →</a>
+                
+            </div>
+        </div>
+
+        <div class="project-card">
+            <div class="screenshot-container">
+                <img src="screenshots/game_83360_0.png" alt="Game Screenshot">
+            </div>
+            <div class="project-info">
+                <h2>llwatkin</h2>
+                <a href="https://llwatkin.github.io/cmpm-121-demo-1" target="_blank">Play Game →</a>
+                
+            </div>
+        </div>
+
+        <div class="project-card">
+            <div class="screenshot-container">
+                <img src="screenshots/game_73325_0.png" alt="Game Screenshot">
+            </div>
+            <div class="project-info">
+                <h2>AniruddhSin</h2>
+                <a href="https://AniruddhSin.github.io/cmpm-121-demo-1" target="_blank">Play Game →</a>
+                
+            </div>
+        </div>
+
+        <div class="project-card">
+            <div class="screenshot-container">
+                <img src="screenshots/game_71987_0.png" alt="Game Screenshot">
+            </div>
+            <div class="project-info">
+                <h2>AntonioPereda</h2>
+                <a href="https://AntonioPereda.github.io/cmpm-121-demo-1" target="_blank">Play Game →</a>
+                
+            </div>
+        </div>
+
+        <div class="project-card">
+            <div class="screenshot-container">
+                <img src="screenshots/game_73848_0.png" alt="Game Screenshot">
+            </div>
+            <div class="project-info">
+                <h2>elin38</h2>
+                <a href="https://elin38.github.io/cmpm-121-demo-1" target="_blank">Play Game →</a>
+                
+            </div>
+        </div>
+
+        <div class="project-card">
+            <div class="screenshot-container">
+                <img src="screenshots/game_101995_0.png" alt="Game Screenshot">
+            </div>
+            <div class="project-info">
+                <h2>AlphaOwlGit</h2>
+                <a href="https://AlphaOwlGit.github.io/cmpm-121-demo-1" target="_blank">Play Game →</a>
+                
+                <details style="margin-top: 0.5rem;">
+                    <summary style="cursor: pointer; color: #888; font-size: 0.8rem;">Console Messages (1)</summary>
+                    <pre style="background: #000; color: #0f0; padding: 0.5rem; font-size: 0.7rem; max-height: 200px; overflow-y: auto; white-space: pre-wrap;">[error] Failed to load resource: the server responded with a status of 404 ()</pre>
+                </details>
+            </div>
+        </div>
+
+        <div class="project-card">
+            <div class="screenshot-container">
+                <img src="screenshots/game_97421_0.png" alt="Game Screenshot">
+            </div>
+            <div class="project-info">
+                <h2>lweislak</h2>
+                <a href="https://lweislak.github.io/cmpm-121-demo-1" target="_blank">Play Game →</a>
+                
+            </div>
+        </div>
+
+        <div class="project-card">
+            <div class="screenshot-container">
+                <img src="screenshots/game_56324_0.png" alt="Game Screenshot">
+            </div>
+            <div class="project-info">
+                <h2>phoebila</h2>
+                <a href="https://phoebila.github.io/cmpm-121-demo-1" target="_blank">Play Game →</a>
+                
+            </div>
+        </div>
+
+        <div class="project-card">
+            <div class="screenshot-container">
+                <img src="screenshots/game_68123_0.png" alt="Game Screenshot">
+            </div>
+            <div class="project-info">
+                <h2>BlankC6874</h2>
+                <a href="https://BlankC6874.github.io/cmpm-121-demo-1" target="_blank">Play Game →</a>
+                
+            </div>
+        </div>
+
+        <div class="project-card">
+            <div class="screenshot-container">
+                <img src="screenshots/game_71475_0.png" alt="Game Screenshot">
+            </div>
+            <div class="project-info">
+                <h2>Ian-Stentz</h2>
+                <a href="https://Ian-Stentz.github.io/cmpm-121-incremental" target="_blank">Play Game →</a>
+                
+            </div>
+        </div>
+
+        <div class="project-card">
+            <div class="screenshot-container">
+                <img src="screenshots/game_87257_0.png" alt="Game Screenshot">
+            </div>
+            <div class="project-info">
+                <h2>vekim00100</h2>
+                <a href="https://vekim00100.github.io/cmpm-121-demo-1.git" target="_blank">Play Game →</a>
+                
+                <details style="margin-top: 0.5rem;">
+                    <summary style="cursor: pointer; color: #888; font-size: 0.8rem;">Console Messages (1)</summary>
+                    <pre style="background: #000; color: #0f0; padding: 0.5rem; font-size: 0.7rem; max-height: 200px; overflow-y: auto; white-space: pre-wrap;">[error] Failed to load resource: the server responded with a status of 404 ()</pre>
+                </details>
+            </div>
+        </div>
+
+        <div class="project-card">
+            <div class="screenshot-container">
+                <img src="screenshots/game_69737_0.png" alt="Game Screenshot">
+            </div>
+            <div class="project-info">
+                <h2>jahliang03</h2>
+                <a href="https://jahliang03.github.io/cmpm-121-demo-1" target="_blank">Play Game →</a>
+                
+            </div>
+        </div>
+
+        <div class="project-card">
+            <div class="screenshot-container">
+                <img src="screenshots/game_69015_0.png" alt="Game Screenshot">
+            </div>
+            <div class="project-info">
+                <h2>ShiriSoul</h2>
+                <a href="https://ShiriSoul.github.io/cmpm-121-demo-1" target="_blank">Play Game →</a>
+                
+            </div>
+        </div>
+
+        <div class="project-card">
+            <div class="screenshot-container">
+                <img src="screenshots/game_70511_0.png" alt="Game Screenshot">
+            </div>
+            <div class="project-info">
+                <h2>Ahhhhh123456</h2>
+                <a href="https://Ahhhhh123456.github.io/cmpm-121-demo-1" target="_blank">Play Game →</a>
+                
+            </div>
+        </div>
+
+        <div class="project-card">
+            <div class="screenshot-container">
+                <img src="screenshots/game_73706_0.png" alt="Game Screenshot">
+            </div>
+            <div class="project-info">
+                <h2>C0m91ex</h2>
+                <a href="https://C0m91ex.github.io/cmpm-121-demo-1" target="_blank">Play Game →</a>
+                
+            </div>
+        </div>
+
+        <div class="project-card">
+            <div class="screenshot-container">
+                <img src="screenshots/game_67285_0.png" alt="Game Screenshot">
+            </div>
+            <div class="project-info">
+                <h2>rozy-dixon</h2>
+                <a href="https://rozy-dixon.github.io/cmpm-121-demo-1" target="_blank">Play Game →</a>
+                
+            </div>
+        </div>
+
+        <div class="project-card">
+            <div class="screenshot-container">
+                <img src="screenshots/game_75561_0.png" alt="Game Screenshot">
+            </div>
+            <div class="project-info">
+                <h2>Nikotsuki</h2>
+                <a href="https://Nikotsuki.github.io/cmpm-121-demo-1.git" target="_blank">Play Game →</a>
+                
+                <details style="margin-top: 0.5rem;">
+                    <summary style="cursor: pointer; color: #888; font-size: 0.8rem;">Console Messages (1)</summary>
+                    <pre style="background: #000; color: #0f0; padding: 0.5rem; font-size: 0.7rem; max-height: 200px; overflow-y: auto; white-space: pre-wrap;">[error] Failed to load resource: the server responded with a status of 404 ()</pre>
+                </details>
+            </div>
+        </div>
+
+        <div class="project-card">
+            <div class="screenshot-container">
+                <img src="screenshots/game_70322_0.png" alt="Game Screenshot">
+            </div>
+            <div class="project-info">
+                <h2>eltonzeng</h2>
+                <a href="https://eltonzeng.github.io/cmpm-121-demo-1" target="_blank">Play Game →</a>
+                
+            </div>
+        </div>
+
+        <div class="project-card">
+            <div class="screenshot-container">
+                <img src="screenshots/game_102965_0.png" alt="Game Screenshot">
+            </div>
+            <div class="project-info">
+                <h2>saminame</h2>
+                <a href="https://saminame.github.io/cmpm-121-demo-1" target="_blank">Play Game →</a>
+                
+            </div>
+        </div>
+
+        <div class="project-card">
+            <div class="screenshot-container">
+                <img src="screenshots/game_82976_0.png" alt="Game Screenshot">
+            </div>
+            <div class="project-info">
+                <h2>quinlanhoang</h2>
+                <a href="https://quinlanhoang.github.io/cmpm-121-demo-1" target="_blank">Play Game →</a>
+                
+            </div>
+        </div>
+
+        <div class="project-card">
+            <div class="screenshot-container">
+                <img src="screenshots/game_86104_0.png" alt="Game Screenshot">
+            </div>
+            <div class="project-info">
+                <h2>Dguerr15</h2>
+                <a href="https://Dguerr15.github.io/cmpm-121-demo-1" target="_blank">Play Game →</a>
+                
+            </div>
+        </div>
+
+        <div class="project-card">
+            <div class="screenshot-container">
+                <img src="screenshots/game_73739_0.png" alt="Game Screenshot">
+            </div>
+            <div class="project-info">
+                <h2>NickCorfmat</h2>
+                <a href="https://NickCorfmat.github.io/cmpm-121-demo-1" target="_blank">Play Game →</a>
+                
+            </div>
+        </div>
+
+        <div class="project-card">
+            <div class="screenshot-container">
+                <img src="screenshots/game_71848_0.png" alt="Game Screenshot">
+            </div>
+            <div class="project-info">
+                <h2>MarvelMcD</h2>
+                <a href="https://MarvelMcD.github.io/cmpm-121-demo-1" target="_blank">Play Game →</a>
+                
+            </div>
+        </div>
+
+        <div class="project-card">
+            <div class="screenshot-container">
+                <img src="screenshots/game_59164_0.png" alt="Game Screenshot">
+            </div>
+            <div class="project-info">
+                <h2>JamesNYim</h2>
+                <a href="https://JamesNYim.github.io/cmpm-121-demo-1" target="_blank">Play Game →</a>
+                
+                <details style="margin-top: 0.5rem;">
+                    <summary style="cursor: pointer; color: #888; font-size: 0.8rem;">Console Messages (1)</summary>
+                    <pre style="background: #000; color: #0f0; padding: 0.5rem; font-size: 0.7rem; max-height: 200px; overflow-y: auto; white-space: pre-wrap;">[log] Updating growth rate</pre>
+                </details>
+            </div>
+        </div>
+
+        <div class="project-card">
+            <div class="screenshot-container">
+                <img src="screenshots/game_73228_0.png" alt="Game Screenshot">
+            </div>
+            <div class="project-info">
+                <h2>ezrafrary</h2>
+                <a href="https://ezrafrary.github.io/cmpm-121-demo-1" target="_blank">Play Game →</a>
+                
+            </div>
+        </div>
+
+        <div class="project-card">
+            <div class="screenshot-container">
+                <img src="screenshots/game_68780_0.png" alt="Game Screenshot">
+            </div>
+            <div class="project-info">
+                <h2>aidansterling6</h2>
+                <a href="https://aidansterling6.github.io/cmpm-121-demo-1" target="_blank">Play Game →</a>
+                
+            </div>
+        </div>
+
+        <div class="project-card">
+            <div class="screenshot-container">
+                <img src="screenshots/game_75402_0.png" alt="Game Screenshot">
+            </div>
+            <div class="project-info">
+                <h2>KeatonShawhan</h2>
+                <a href="https://KeatonShawhan.github.io/cmpm-121-demo-1" target="_blank">Play Game →</a>
+                
+            </div>
+        </div>
+
+        <div class="project-card">
+            <div class="screenshot-container">
+                <img src="screenshots/game_98176_0.png" alt="Game Screenshot">
+            </div>
+            <div class="project-info">
+                <h2>mecampan</h2>
+                <a href="https://mecampan.github.io/cmpm-121-demo-1" target="_blank">Play Game →</a>
+                
+            </div>
+        </div>
+
+        <div class="project-card">
+            <div class="screenshot-container">
+                <img src="screenshots/game_69290_0.png" alt="Game Screenshot">
+            </div>
+            <div class="project-info">
+                <h2>tnguy510</h2>
+                <a href="https://tnguy510.github.io/cmpm-121-demo-1" target="_blank">Play Game →</a>
+                
+            </div>
+        </div>
+
+        <div class="project-card">
+            <div class="screenshot-container">
+                <img src="screenshots/game_85489_0.png" alt="Game Screenshot">
+            </div>
+            <div class="project-info">
+                <h2>lrtannerUCSC</h2>
+                <a href="https://lrtannerUCSC.github.io/cmpm-121-demo-1" target="_blank">Play Game →</a>
+                
+            </div>
+        </div>
+
+        <div class="project-card">
+            <div class="screenshot-container">
+                <img src="screenshots/game_84564_0.png" alt="Game Screenshot">
+            </div>
+            <div class="project-info">
+                <h2>RayWang0416</h2>
+                <a href="https://RayWang0416.github.io/cmpm-121-demo-1" target="_blank">Play Game →</a>
+                
+            </div>
+        </div>
+
+        <div class="project-card">
+            <div class="screenshot-container">
+                <img src="screenshots/game_72726_0.png" alt="Game Screenshot">
+            </div>
+            <div class="project-info">
+                <h2>nhaticus</h2>
+                <a href="https://nhaticus.github.io/cmpm-121-demo-1" target="_blank">Play Game →</a>
+                
+            </div>
+        </div>
+
+        <div class="project-card">
+            <div class="screenshot-container">
+                <img src="screenshots/game_83991_0.png" alt="Game Screenshot">
+            </div>
+            <div class="project-info">
+                <h2>YazmynS</h2>
+                <a href="https://YazmynS.github.io/cmpm-121-demo-1" target="_blank">Play Game →</a>
+                
+                <details style="margin-top: 0.5rem;">
+                    <summary style="cursor: pointer; color: #888; font-size: 0.8rem;">Console Messages (1)</summary>
+                    <pre style="background: #000; color: #0f0; padding: 0.5rem; font-size: 0.7rem; max-height: 200px; overflow-y: auto; white-space: pre-wrap;">[error] Failed to load resource: the server responded with a status of 404 ()</pre>
+                </details>
+            </div>
+        </div>
+
+        <div class="project-card">
+            <div class="screenshot-container">
+                <img src="screenshots/game_69222_0.png" alt="Game Screenshot">
+            </div>
+            <div class="project-info">
+                <h2>EltZ36</h2>
+                <a href="https://EltZ36.github.io/cmpm-121-demo-1" target="_blank">Play Game →</a>
+                
+            </div>
+        </div>
+
+        <div class="project-card">
+            <div class="screenshot-container">
+                <img src="screenshots/game_99538_0.png" alt="Game Screenshot">
+            </div>
+            <div class="project-info">
+                <h2>EllieM-gd</h2>
+                <a href="https://EllieM-gd.github.io/cmpm-121-demo-1" target="_blank">Play Game →</a>
+                
+            </div>
+        </div>
+
+        <div class="project-card">
+            <div class="screenshot-container">
+                <img src="screenshots/game_100641_0.png" alt="Game Screenshot">
+            </div>
+            <div class="project-info">
+                <h2>Confoosion</h2>
+                <a href="https://Confoosion.github.io/cmpm-121-demo-1" target="_blank">Play Game →</a>
+                
+            </div>
+        </div>
+
+        <div class="project-card">
+            <div class="screenshot-container">
+                <img src="screenshots/game_72150_0.png" alt="Game Screenshot">
+            </div>
+            <div class="project-info">
+                <h2>JaydenChung</h2>
+                <a href="https://JaydenChung.github.io/cmpm-121-demo-1" target="_blank">Play Game →</a>
+                
+            </div>
+        </div>
+
+        <div class="project-card">
+            <div class="screenshot-container">
+                <img src="screenshots/game_95050_0.png" alt="Game Screenshot">
+            </div>
+            <div class="project-info">
+                <h2>corvuscorae</h2>
+                <a href="https://corvuscorae.github.io/cmpm-121-demo-1" target="_blank">Play Game →</a>
+                
+                <details style="margin-top: 0.5rem;">
+                    <summary style="cursor: pointer; color: #888; font-size: 0.8rem;">Console Messages (2)</summary>
+                    <pre style="background: #000; color: #0f0; padding: 0.5rem; font-size: 0.7rem; max-height: 200px; overflow-y: auto; white-space: pre-wrap;">[log] JSHandle@node
+[log] JSHandle@node</pre>
+                </details>
+            </div>
+        </div>
+
+        <div class="project-card">
+            <div class="screenshot-container">
+                <img src="screenshots/game_71035_0.png" alt="Game Screenshot">
+            </div>
+            <div class="project-info">
+                <h2>dboyer03</h2>
+                <a href="https://dboyer03.github.io/CMPM-121-Demo-1" target="_blank">Play Game →</a>
+                
+            </div>
+        </div>
+
+        <div class="project-card">
+            <div class="screenshot-container">
+                <img src="screenshots/game_70515_0.png" alt="Game Screenshot">
+            </div>
+            <div class="project-info">
+                <h2>staypat</h2>
+                <a href="https://staypat.github.io/cmpm-121-demo-1" target="_blank">Play Game →</a>
+                
+                <details style="margin-top: 0.5rem;">
+                    <summary style="cursor: pointer; color: #888; font-size: 0.8rem;">Console Messages (1)</summary>
+                    <pre style="background: #000; color: #0f0; padding: 0.5rem; font-size: 0.7rem; max-height: 200px; overflow-y: auto; white-space: pre-wrap;">[error] Failed to load resource: the server responded with a status of 404 ()</pre>
+                </details>
+            </div>
+        </div>
+
+        <div class="project-card">
+            <div class="screenshot-container">
+                <img src="screenshots/game_53977_0.png" alt="Game Screenshot">
+            </div>
+            <div class="project-info">
+                <h2>scso-ucsc</h2>
+                <a href="https://scso-ucsc.github.io/Incremental-Game-Development" target="_blank">Play Game →</a>
+                
+            </div>
+        </div>
+
+        <div class="project-card">
+            <div class="screenshot-container">
+                <img src="screenshots/game_99268_0.png" alt="Game Screenshot">
+            </div>
+            <div class="project-info">
+                <h2>Shredderman64</h2>
+                <a href="https://Shredderman64.github.io/cmpm-121-demo-1" target="_blank">Play Game →</a>
+                
+            </div>
+        </div>
+
+        <div class="project-card">
+            <div class="screenshot-container">
+                <img src="screenshots/game_69970_0.png" alt="Game Screenshot">
+            </div>
+            <div class="project-info">
+                <h2>Kevingallegos2003</h2>
+                <a href="https://Kevingallegos2003.github.io/cmpm-121-demo-1" target="_blank">Play Game →</a>
+                
+            </div>
+        </div>
+
+        <div class="project-card">
+            <div class="screenshot-container">
+                <img src="screenshots/game_102914_0.png" alt="Game Screenshot">
+            </div>
+            <div class="project-info">
+                <h2>bran-1215</h2>
+                <a href="https://bran-1215.github.io/cmpm-121-demo-1" target="_blank">Play Game →</a>
+                
+            </div>
+        </div>
+
+        <div class="project-card">
+            <div class="screenshot-container">
+                <img src="screenshots/game_83028_0.png" alt="Game Screenshot">
+            </div>
+            <div class="project-info">
+                <h2>ymalegao</h2>
+                <a href="https://ymalegao.github.io/cmpm-121-demo-1" target="_blank">Play Game →</a>
+                
+                <details style="margin-top: 0.5rem;">
+                    <summary style="cursor: pointer; color: #888; font-size: 0.8rem;">Console Messages (1)</summary>
+                    <pre style="background: #000; color: #0f0; padding: 0.5rem; font-size: 0.7rem; max-height: 200px; overflow-y: auto; white-space: pre-wrap;">[error] Failed to load resource: the server responded with a status of 404 ()</pre>
+                </details>
+            </div>
+        </div>
+
+        <div class="project-card">
+            <div class="screenshot-container">
+                <img src="screenshots/game_71097_0.png" alt="Game Screenshot">
+            </div>
+            <div class="project-info">
+                <h2>lmurray045</h2>
+                <a href="https://lmurray045.github.io/cmpm-121-demo-1" target="_blank">Play Game →</a>
+                
+            </div>
+        </div>
+
+        <div class="project-card">
+            <div class="screenshot-container">
+                <img src="screenshots/game_83580_0.png" alt="Game Screenshot">
+            </div>
+            <div class="project-info">
+                <h2>jzara3115</h2>
+                <a href="https://jzara3115.github.io/cmpm-121-demo-1" target="_blank">Play Game →</a>
+                
+            </div>
+        </div>
+
+        <div class="project-card">
+            <div class="screenshot-container">
+                <img src="screenshots/game_71913_0.png" alt="Game Screenshot">
+            </div>
+            <div class="project-info">
+                <h2>kvanarsd</h2>
+                <a href="https://kvanarsd.github.io/cmpm-121-demo-1" target="_blank">Play Game →</a>
+                
+            </div>
+        </div>
+
+        <div class="project-card">
+            <div class="screenshot-container">
+                <img src="screenshots/game_70385_0.png" alt="Game Screenshot">
+            </div>
+            <div class="project-info">
+                <h2>Jkumar13</h2>
+                <a href="https://Jkumar13.github.io/cmpm-121-demo-1" target="_blank">Play Game →</a>
+                
+                <details style="margin-top: 0.5rem;">
+                    <summary style="cursor: pointer; color: #888; font-size: 0.8rem;">Console Messages (241)</summary>
+                    <pre style="background: #000; color: #0f0; padding: 0.5rem; font-size: 0.7rem; max-height: 200px; overflow-y: auto; white-space: pre-wrap;">[log] 0
+[log] 0
+[log] 0
+[log] 0
+[log] 0
+[log] 0
+[log] 0
+[log] 0
+[log] 0
+[log] 0
+[log] 0
+[log] 0
+[log] 0
+[log] 0
+[log] 0
+[log] 0
+[log] 0
+[log] 0
+[log] 0
+[log] 0
+[log] 0
+[log] 0
+[log] 0
+[log] 0
+[log] 0
+[log] 0
+[log] 0
+[log] 0
+[log] 0
+[log] 0
+[log] 0
+[log] 0
+[log] 0
+[log] 0
+[log] 0
+[log] 0
+[log] 0
+[log] 0
+[log] 0
+[log] 0
+[log] 0
+[log] 0
+[log] 0
+[log] 0
+[log] 0
+[log] 0
+[log] 0
+[log] 0
+[log] 0
+[log] 0
+[log] 0
+[log] 0
+[log] 0
+[log] 0
+[log] 0
+[log] 0
+[log] 0
+[log] 0
+[log] 0
+[log] 0
+[log] 0
+[log] 0
+[log] 0
+[log] 0
+[log] 0
+[log] 0
+[log] 0
+[log] 0
+[log] 0
+[log] 0
+[log] 0
+[log] 0
+[log] 0
+[log] 0
+[log] 0
+[log] 0
+[log] 0
+[log] 0
+[log] 0
+[log] 0
+[log] 0
+[log] 0
+[log] 0
+[log] 0
+[log] 0
+[log] 0
+[log] 0
+[log] 0
+[log] 0
+[log] 0
+[log] 0
+[log] 0
+[log] 0
+[log] 0
+[log] 0
+[log] 0
+[log] 0
+[log] 0
+[log] 0
+[log] 0
+[log] 0
+[log] 0
+[log] 0
+[log] 0
+[log] 0
+[log] 0
+[log] 0
+[log] 0
+[log] 0
+[log] 0
+[log] 0
+[log] 0
+[log] 0
+[log] 0
+[log] 0
+[log] 0
+[log] 0
+[log] 0
+[log] 0
+[log] 0
+[log] 0
+[log] 0
+[log] 0
+[log] 0
+[log] 0
+[log] 0
+[log] 0
+[log] 0
+[log] 0
+[log] 0
+[log] 0
+[log] 0
+[log] 0
+[log] 0
+[log] 0
+[log] 0
+[log] 0
+[log] 0
+[log] 0
+[log] 0
+[log] 0
+[log] 0
+[log] 0
+[log] 0
+[log] 0
+[log] 0
+[log] 0
+[log] 0
+[log] 0
+[log] 0
+[log] 0
+[log] 0
+[log] 0
+[log] 0
+[log] 0
+[log] 0
+[log] 0
+[log] 0
+[log] 0
+[log] 0
+[log] 0
+[log] 0
+[log] 0
+[log] 0
+[log] 0
+[log] 0
+[log] 0
+[log] 0
+[log] 0
+[log] 0
+[log] 0
+[log] 0
+[log] 0
+[log] 0
+[log] 0
+[log] 0
+[log] 0
+[log] 0
+[log] 0
+[log] 0
+[log] 0
+[log] 0
+[log] 0
+[log] 0
+[log] 0
+[log] 0
+[log] 0
+[log] 0
+[log] 0
+[log] 0
+[log] 0
+[log] 0
+[log] 0
+[log] 0
+[log] 0
+[log] 0
+[log] 0
+[log] 0
+[log] 0
+[log] 0
+[log] 0
+[log] 0
+[log] 0
+[log] 0
+[log] 0
+[log] 0
+[log] 0
+[log] 0
+[log] 0
+[log] 0
+[log] 0
+[log] 0
+[log] 0
+[log] 0
+[log] 0
+[log] 0
+[log] 0
+[log] 0
+[log] 0
+[log] 0
+[log] 0
+[log] 0
+[log] 0
+[log] 0
+[log] 0
+[log] 0
+[log] 0
+[log] 0
+[log] 0
+[log] 0
+[log] 0
+[log] 0
+[log] 0
+[log] 0
+[log] 0
+[log] 0
+[log] 0
+[log] 0
+[log] 0
+[log] 0
+[log] 0</pre>
+                </details>
+            </div>
+        </div>
+
+        <div class="project-card">
+            <div class="screenshot-container">
+                <img src="screenshots/game_101188_0.png" alt="Game Screenshot">
+            </div>
+            <div class="project-info">
+                <h2>Epsilon-Galaxy</h2>
+                <a href="https://Epsilon-Galaxy.github.io/cmpm-121-demo-1" target="_blank">Play Game →</a>
+                
+            </div>
+        </div>
+
+        <div class="project-card">
+            <div class="screenshot-container">
+                <img src="screenshots/game_84886_0.png" alt="Game Screenshot">
+            </div>
+            <div class="project-info">
+                <h2>actiasAnii</h2>
+                <a href="https://actiasAnii.github.io/cmpm-121-demo-1" target="_blank">Play Game →</a>
+                
+            </div>
+        </div>
+
+        <div class="project-card">
+            <div class="screenshot-container">
+                <img src="screenshots/game_73258_0.png" alt="Game Screenshot">
+            </div>
+            <div class="project-info">
+                <h2>Herrerasaurus</h2>
+                <a href="https://Herrerasaurus.github.io/cmpm-121-demo-1" target="_blank">Play Game →</a>
+                
+                <details style="margin-top: 0.5rem;">
+                    <summary style="cursor: pointer; color: #888; font-size: 0.8rem;">Console Messages (1)</summary>
+                    <pre style="background: #000; color: #0f0; padding: 0.5rem; font-size: 0.7rem; max-height: 200px; overflow-y: auto; white-space: pre-wrap;">Page error: Cannot access 'o' before initialization</pre>
+                </details>
+            </div>
+        </div>
+
+        <div class="project-card">
+            <div class="screenshot-container">
+                <img src="screenshots/game_82734_0.png" alt="Game Screenshot">
+            </div>
+            <div class="project-info">
+                <h2>jaxonRuiz</h2>
+                <a href="https://jaxonRuiz.github.io/cmpm-121-demo-1" target="_blank">Play Game →</a>
+                
+            </div>
+        </div>
+
+        <div class="project-card">
+            <div class="screenshot-container">
+                <img src="screenshots/game_60761_0.png" alt="Game Screenshot">
+            </div>
+            <div class="project-info">
+                <h2>SRparadox</h2>
+                <a href="https://SRparadox.github.io/cmpm-121-demo-1" target="_blank">Play Game →</a>
+                
+            </div>
+        </div>
+
+        <div class="project-card">
+            <div class="screenshot-container">
+                <img src="screenshots/game_67736_0.png" alt="Game Screenshot">
+            </div>
+            <div class="project-info">
+                <h2>carprulez</h2>
+                <a href="https://carprulez.github.io/cmpm-121-demo-1" target="_blank">Play Game →</a>
+                
+            </div>
+        </div>
+
+        <div class="project-card">
+            <div class="screenshot-container">
+                <img src="screenshots/game_75460_0.png" alt="Game Screenshot">
+            </div>
+            <div class="project-info">
+                <h2>AshleyJKnapp</h2>
+                <a href="https://AshleyJKnapp.github.io/cmpm-121-demo-1" target="_blank">Play Game →</a>
+                
+                <details style="margin-top: 0.5rem;">
+                    <summary style="cursor: pointer; color: #888; font-size: 0.8rem;">Console Messages (2)</summary>
+                    <pre style="background: #000; color: #0f0; padding: 0.5rem; font-size: 0.7rem; max-height: 200px; overflow-y: auto; white-space: pre-wrap;">[error] Failed to load resource: the server responded with a status of 404 ()
+[error] Failed to load resource: the server responded with a status of 404 ()</pre>
+                </details>
+            </div>
+        </div>
+
+        <div class="project-card">
+            <div class="screenshot-container">
+                <img src="screenshots/game_95359_0.png" alt="Game Screenshot">
+            </div>
+            <div class="project-info">
+                <h2>NateValley</h2>
+                <a href="https://NateValley.github.io/cmpm-121-demo-1" target="_blank">Play Game →</a>
+                
+                <details style="margin-top: 0.5rem;">
+                    <summary style="cursor: pointer; color: #888; font-size: 0.8rem;">Console Messages (6)</summary>
+                    <pre style="background: #000; color: #0f0; padding: 0.5rem; font-size: 0.7rem; max-height: 200px; overflow-y: auto; white-space: pre-wrap;">[error] Failed to load resource: the server responded with a status of 404 ()
+[error] Failed to load resource: the server responded with a status of 404 ()
+[error] Failed to load resource: the server responded with a status of 404 ()
+[error] Failed to load resource: the server responded with a status of 404 ()
+[error] Failed to load resource: the server responded with a status of 404 ()
+[error] Failed to load resource: the server responded with a status of 404 ()</pre>
+                </details>
+            </div>
+        </div>
+
+        <div class="project-card">
+            <div class="screenshot-container">
+                <img src="screenshots/game_73239_0.png" alt="Game Screenshot">
+            </div>
+            <div class="project-info">
+                <h2>Juno-Cheng</h2>
+                <a href="https://Juno-Cheng.github.io/cmpm-121-demo-1" target="_blank">Play Game →</a>
+                
+            </div>
+        </div>
+
+        <div class="project-card">
+            <div class="screenshot-container">
+                <img src="screenshots/game_69239_0.png" alt="Game Screenshot">
+            </div>
+            <div class="project-info">
+                <h2>alukaze</h2>
+                <a href="https://alukaze.github.io/cmpm-121-demo-1" target="_blank">Play Game →</a>
+                
+            </div>
+        </div>
+
+        <div class="project-card">
+            <div class="screenshot-container">
+                <img src="screenshots/game_87466_0.png" alt="Game Screenshot">
+            </div>
+            <div class="project-info">
+                <h2>terumafu</h2>
+                <a href="https://terumafu.github.io/cmpm-121-demo-1" target="_blank">Play Game →</a>
+                
+                <details style="margin-top: 0.5rem;">
+                    <summary style="cursor: pointer; color: #888; font-size: 0.8rem;">Console Messages (1)</summary>
+                    <pre style="background: #000; color: #0f0; padding: 0.5rem; font-size: 0.7rem; max-height: 200px; overflow-y: auto; white-space: pre-wrap;">[error] Failed to load resource: the server responded with a status of 404 ()</pre>
+                </details>
+            </div>
+        </div>
+
+        <div class="project-card">
+            <div class="screenshot-container">
+                <img src="screenshots/game_83863_0.png" alt="Game Screenshot">
+            </div>
+            <div class="project-info">
+                <h2>violetferret</h2>
+                <a href="https://violetferret.github.io/cmpm-121-demo-1" target="_blank">Play Game →</a>
+                
+            </div>
+        </div>
+
+        <div class="project-card">
+            <div class="screenshot-container">
+                <img src="screenshots/game_102273_0.png" alt="Game Screenshot">
+            </div>
+            <div class="project-info">
+                <h2>AndrBy1</h2>
+                <a href="https://AndrBy1.github.io/cmpm-121-demo-1" target="_blank">Play Game →</a>
+                
+                <details style="margin-top: 0.5rem;">
+                    <summary style="cursor: pointer; color: #888; font-size: 0.8rem;">Console Messages (1)</summary>
+                    <pre style="background: #000; color: #0f0; padding: 0.5rem; font-size: 0.7rem; max-height: 200px; overflow-y: auto; white-space: pre-wrap;">[log] [Object, Object, Object, Object, Object]</pre>
+                </details>
+            </div>
+        </div>
+
+        <div class="project-card">
+            <div class="screenshot-container">
+                <img src="screenshots/game_92141_0.png" alt="Game Screenshot">
+            </div>
+            <div class="project-info">
+                <h2>zkdavids-ucsc</h2>
+                <a href="https://zkdavids-ucsc.github.io/cmpm-121-demo-1" target="_blank">Play Game →</a>
+                
+            </div>
+        </div>
+
+        <div class="project-card">
+            <div class="screenshot-container">
+                <img src="screenshots/game_85894_0.png" alt="Game Screenshot">
+            </div>
+            <div class="project-info">
+                <h2>ederyc</h2>
+                <a href="https://ederyc.github.io/cmpm-121-demo-1-ederyc-fork" target="_blank">Play Game →</a>
+                
+            </div>
+        </div>
+
+        <div class="project-card">
+            <div class="screenshot-container">
+                <img src="screenshots/game_57351_0.png" alt="Game Screenshot">
+            </div>
+            <div class="project-info">
+                <h2>izaiahlozano</h2>
+                <a href="https://izaiahlozano.github.io/cmpm-121-demo-1/" target="_blank">Play Game →</a>
+                
+            </div>
+        </div>
+
+        <div class="project-card">
+            <div class="screenshot-container">
+                <img src="screenshots/game_60230_0.png" alt="Game Screenshot">
+            </div>
+            <div class="project-info">
+                <h2>guageHHH5</h2>
+                <a href="https://guageHHH5.github.io/cmpm-121-demo-1" target="_blank">Play Game →</a>
+                
+            </div>
+        </div>
+
+        <div class="project-card">
+            <div class="screenshot-container">
+                <img src="screenshots/game_92075_0.png" alt="Game Screenshot">
+            </div>
+            <div class="project-info">
+                <h2>venomissionary</h2>
+                <a href="https://venomissionary.github.io/cmpm-121-demo-1.git" target="_blank">Play Game →</a>
+                
+                <details style="margin-top: 0.5rem;">
+                    <summary style="cursor: pointer; color: #888; font-size: 0.8rem;">Console Messages (1)</summary>
+                    <pre style="background: #000; color: #0f0; padding: 0.5rem; font-size: 0.7rem; max-height: 200px; overflow-y: auto; white-space: pre-wrap;">[error] Failed to load resource: the server responded with a status of 404 ()</pre>
+                </details>
+            </div>
+        </div>
+
+        <div class="project-card">
+            <div class="screenshot-container">
+                <img src="screenshots/game_70040_0.png" alt="Game Screenshot">
+            </div>
+            <div class="project-info">
+                <h2>Cheristic</h2>
+                <a href="https://Cheristic.github.io/cmpm-121-demo-1" target="_blank">Play Game →</a>
+                
+            </div>
+        </div>
+
+        <div class="project-card">
+            <div class="screenshot-container">
+                <img src="screenshots/game_68800_0.png" alt="Game Screenshot">
+            </div>
+            <div class="project-info">
+                <h2>Ixfolia</h2>
+                <a href="https://Ixfolia.github.io/cmpm-121-demo-1" target="_blank">Play Game →</a>
+                
+            </div>
+        </div>
+
+        <div class="project-card">
+            <div class="screenshot-container">
+                <img src="screenshots/game_97639_0.png" alt="Game Screenshot">
+            </div>
+            <div class="project-info">
+                <h2>CalvinHunter03</h2>
+                <a href="https://CalvinHunter03.github.io/cmpm-121-demo-1" target="_blank">Play Game →</a>
+                
+                <details style="margin-top: 0.5rem;">
+                    <summary style="cursor: pointer; color: #888; font-size: 0.8rem;">Console Messages (1)</summary>
+                    <pre style="background: #000; color: #0f0; padding: 0.5rem; font-size: 0.7rem; max-height: 200px; overflow-y: auto; white-space: pre-wrap;">[error] Failed to load resource: the server responded with a status of 404 ()</pre>
+                </details>
+            </div>
+        </div>
+
+        <div class="project-card">
+            <div class="screenshot-container">
+                <img src="screenshots/game_97725_0.png" alt="Game Screenshot">
+            </div>
+            <div class="project-info">
+                <h2>exterminathan</h2>
+                <a href="https://exterminathan.github.io/cmpm-121-D1" target="_blank">Play Game →</a>
+                
+            </div>
+        </div>
+
+        <div class="project-card">
+            <div class="screenshot-container">
+                <img src="screenshots/game_87100_0.png" alt="Game Screenshot">
+            </div>
+            <div class="project-info">
+                <h2>Jsanc189</h2>
+                <a href="https://Jsanc189.github.io/cmpm-121-demo-1" target="_blank">Play Game →</a>
+                
+            </div>
+        </div>
+
+        <div class="project-card">
+            <div class="screenshot-container">
+                <img src="screenshots/game_73742_0.png" alt="Game Screenshot">
+            </div>
+            <div class="project-info">
+                <h2>rndmcnlly</h2>
+                <a href="https://rndmcnlly.github.io/cmpm-121-demo-1" target="_blank">Play Game →</a>
+                
+            </div>
+        </div>
+
+        <div class="project-card">
+            <div class="screenshot-container">
+                <img src="screenshots/game_92016_0.png" alt="Game Screenshot">
+            </div>
+            <div class="project-info">
+                <h2>akhalim1</h2>
+                <a href="https://akhalim1.github.io/cmpm-121-demo-1" target="_blank">Play Game →</a>
+                
+            </div>
+        </div>
+
+        <div class="project-card">
+            <div class="screenshot-container">
+                <img src="screenshots/game_87712_0.png" alt="Game Screenshot">
+            </div>
+            <div class="project-info">
+                <h2>Justin-Lam</h2>
+                <a href="https://Justin-Lam.github.io/cmpm-121-demo-1" target="_blank">Play Game →</a>
+                
+                <details style="margin-top: 0.5rem;">
+                    <summary style="cursor: pointer; color: #888; font-size: 0.8rem;">Console Messages (1)</summary>
+                    <pre style="background: #000; color: #0f0; padding: 0.5rem; font-size: 0.7rem; max-height: 200px; overflow-y: auto; white-space: pre-wrap;">[error] Failed to load resource: the server responded with a status of 404 ()</pre>
+                </details>
+            </div>
+        </div>
+
+        <div class="project-card">
+            <div class="screenshot-container">
+                <img src="screenshots/game_68235_0.png" alt="Game Screenshot">
+            </div>
+            <div class="project-info">
+                <h2>alitaquie</h2>
+                <a href="https://alitaquie.github.io/cmpm-121-demo-1" target="_blank">Play Game →</a>
+                
+            </div>
+        </div>
+
+        <div class="project-card">
+            <div class="screenshot-container">
+                <img src="screenshots/game_75598_0.png" alt="Game Screenshot">
+            </div>
+            <div class="project-info">
+                <h2>lmurayam</h2>
+                <a href="https://lmurayam.github.io/cmpm-121-demo-1" target="_blank">Play Game →</a>
+                
+            </div>
+        </div>
+
+        <div class="project-card">
+            <div class="screenshot-container">
+                <img src="screenshots/game_97644_0.png" alt="Game Screenshot">
+            </div>
+            <div class="project-info">
+                <h2>Mako1688</h2>
+                <a href="https://Mako1688.github.io/cmpm-121-demo-1" target="_blank">Play Game →</a>
+                
+            </div>
+        </div>
+
+        <div class="project-card">
+            <div class="screenshot-container">
+                <img src="screenshots/game_73454_0.png" alt="Game Screenshot">
+            </div>
+            <div class="project-info">
+                <h2>benhess02</h2>
+                <a href="https://benhess02.github.io/cmpm-121-demo-1" target="_blank">Play Game →</a>
+                
+            </div>
+        </div>
+
+        <div class="project-card">
+            <div class="screenshot-container">
+                <img src="screenshots/game_98496_0.png" alt="Game Screenshot">
+            </div>
+            <div class="project-info">
+                <h2>Rmojarro1</h2>
+                <a href="https://Rmojarro1.github.io/cmpm-121-demo-1" target="_blank">Play Game →</a>
+                
+                <details style="margin-top: 0.5rem;">
+                    <summary style="cursor: pointer; color: #888; font-size: 0.8rem;">Console Messages (1)</summary>
+                    <pre style="background: #000; color: #0f0; padding: 0.5rem; font-size: 0.7rem; max-height: 200px; overflow-y: auto; white-space: pre-wrap;">[error] Failed to load resource: the server responded with a status of 404 ()</pre>
+                </details>
+            </div>
+        </div>
+
+        <div class="project-card">
+            <div class="screenshot-container">
+                <img src="screenshots/game_74464_0.png" alt="Game Screenshot">
+            </div>
+            <div class="project-info">
+                <h2>jmclane21</h2>
+                <a href="https://jmclane21.github.io/cmpm-121-demo-1" target="_blank">Play Game →</a>
+                
+            </div>
+        </div>
+
+        <div class="project-card">
+            <div class="screenshot-container">
+                <img src="screenshots/game_72455_0.png" alt="Game Screenshot">
+            </div>
+            <div class="project-info">
+                <h2>MaxKluiwstraDescalle</h2>
+                <a href="https://MaxKluiwstraDescalle.github.io/cmpm-121-demo-1" target="_blank">Play Game →</a>
+                
+            </div>
+        </div>
+
+        <div class="project-card">
+            <div class="screenshot-container">
+                <img src="screenshots/game_85314_0.png" alt="Game Screenshot">
+            </div>
+            <div class="project-info">
+                <h2>sushisuwa</h2>
+                <a href="https://sushisuwa.github.io/cmpm-121-demo-1" target="_blank">Play Game →</a>
+                
+            </div>
+        </div>
+
+        <div class="project-card">
+            <div class="screenshot-container">
+                <img src="screenshots/game_70877_0.png" alt="Game Screenshot">
+            </div>
+            <div class="project-info">
+                <h2>AcerCristea</h2>
+                <a href="https://AcerCristea.github.io/cmpm-121-demo-1.git" target="_blank">Play Game →</a>
+                
+                <details style="margin-top: 0.5rem;">
+                    <summary style="cursor: pointer; color: #888; font-size: 0.8rem;">Console Messages (1)</summary>
+                    <pre style="background: #000; color: #0f0; padding: 0.5rem; font-size: 0.7rem; max-height: 200px; overflow-y: auto; white-space: pre-wrap;">[error] Failed to load resource: the server responded with a status of 404 ()</pre>
+                </details>
+            </div>
+        </div>
+
+        <div class="project-card">
+            <div class="screenshot-container">
+                <img src="screenshots/game_103057_0.png" alt="Game Screenshot">
+            </div>
+            <div class="project-info">
+                <h2>nickdilo55</h2>
+                <a href="https://nickdilo55.github.io/cmpm-121-demo-1" target="_blank">Play Game →</a>
+                
+            </div>
+        </div>
+
+        <div class="project-card">
+            <div class="screenshot-container">
+                <img src="screenshots/game_73805_0.png" alt="Game Screenshot">
+            </div>
+            <div class="project-info">
+                <h2>Tudoumi127</h2>
+                <a href="https://Tudoumi127.github.io/cmpm-121-demo-1" target="_blank">Play Game →</a>
+                
+            </div>
+        </div>
+
+        <div class="project-card">
+            <div class="screenshot-container">
+                <img src="screenshots/game_89774_0.png" alt="Game Screenshot">
+            </div>
+            <div class="project-info">
+                <h2>14N-W4774c3</h2>
+                <a href="https://14N-W4774c3.github.io/cmpm-121-demo-1" target="_blank">Play Game →</a>
+                
+            </div>
+        </div>
+
+        <div class="project-card">
+            <div class="screenshot-container">
+                <img src="screenshots/game_101289_0.png" alt="Game Screenshot">
+            </div>
+            <div class="project-info">
+                <h2>IanLiu2603</h2>
+                <a href="https://IanLiu2603.github.io/cmpm-121-demo-1" target="_blank">Play Game →</a>
+                
+            </div>
+        </div>
+
+        <div class="project-card">
+            <div class="screenshot-container">
+                <img src="screenshots/game_54471_0.png" alt="Game Screenshot">
+            </div>
+            <div class="project-info">
+                <h2>Carolyn-Hope256</h2>
+                <a href="https://Carolyn-Hope256.github.io/cmpm-121-demo-cmhope" target="_blank">Play Game →</a>
+                
+                <details style="margin-top: 0.5rem;">
+                    <summary style="cursor: pointer; color: #888; font-size: 0.8rem;">Console Messages (1)</summary>
+                    <pre style="background: #000; color: #0f0; padding: 0.5rem; font-size: 0.7rem; max-height: 200px; overflow-y: auto; white-space: pre-wrap;">[log] object</pre>
+                </details>
+            </div>
+        </div>
+
+        <div class="project-card">
+            <div class="screenshot-container">
+                <img src="screenshots/game_69325_0.png" alt="Game Screenshot">
+            </div>
+            <div class="project-info">
+                <h2>Juicestine01</h2>
+                <a href="https://Juicestine01.github.io/cmpm-121-demo-1" target="_blank">Play Game →</a>
+                
+            </div>
+        </div>
+
+        <div class="project-card">
+            <div class="screenshot-container">
+                <img src="screenshots/game_86599_0.png" alt="Game Screenshot">
+            </div>
+            <div class="project-info">
+                <h2>CharlizeSerrano5</h2>
+                <a href="https://CharlizeSerrano5.github.io/cmpm-121-demo-1" target="_blank">Play Game →</a>
+                
+            </div>
+        </div>
+
+        <div class="project-card">
+            <div class="screenshot-container">
+                <img src="screenshots/game_84601_0.png" alt="Game Screenshot">
+            </div>
+            <div class="project-info">
+                <h2>mapeggs</h2>
+                <a href="https://mapeggs.github.io/cmpm-121-demo-1/" target="_blank">Play Game →</a>
+                
+            </div>
+        </div>
+
+        <div class="project-card">
+            <div class="screenshot-container">
+                <img src="screenshots/game_102930_0.png" alt="Game Screenshot">
+            </div>
+            <div class="project-info">
+                <h2>Ryan-England</h2>
+                <a href="https://Ryan-England.github.io/Incremental_Game" target="_blank">Play Game →</a>
+                
+            </div>
+        </div>
+
+        <div class="project-card">
+            <div class="screenshot-container">
+                <img src="screenshots/game_84862_0.png" alt="Game Screenshot">
+            </div>
+            <div class="project-info">
+                <h2>AKris0090</h2>
+                <a href="https://AKris0090.github.io/cmpm-121-demo-1" target="_blank">Play Game →</a>
+                
+                <details style="margin-top: 0.5rem;">
+                    <summary style="cursor: pointer; color: #888; font-size: 0.8rem;">Console Messages (1)</summary>
+                    <pre style="background: #000; color: #0f0; padding: 0.5rem; font-size: 0.7rem; max-height: 200px; overflow-y: auto; white-space: pre-wrap;">Screenshot error: Page.goto: Timeout 30000ms exceeded.
+Call log:
+  - navigating to "https://akris0090.github.io/cmpm-121-demo-1", waiting until "networkidle"
+</pre>
+                </details>
+            </div>
+        </div>
+
+    </div>
+    
+    <div class="update-info">
+        Last updated: October 07, 2025 at 02:45 PM
+    </div>
+    
+    <script>
+        // Auto-refresh every 30 seconds to show progress
+        setTimeout(() => {
+            window.location.reload();
+        }, 30000);
+    </script>
+</body>
+</html>
