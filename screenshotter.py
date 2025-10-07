@@ -12,7 +12,7 @@
 
 """
 Gallery Generator for Incremental Games
-Usage: ./generate_gallery.py
+Usage: uv run generate_gallery.py
 """
 
 import asyncio
